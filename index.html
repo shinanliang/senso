@@ -495,7 +495,7 @@ class MaskViewer{
  destroy(){this.dead=true;cancelAnimationFrame(this.raf);this.buttons.forEach(b=>b.remove())}
 }
 
-let selectedModule='text', connectionPhase='connected', connectionTimer=null;
+let selectedModule=null, connectionPhase='connected', connectionTimer=null;
 const statusModules=[
  {key:'light',label:'Light',name:'Light',icon:'light',region:'Both inner eye openings'},
  {key:'sound',label:'Sound',name:'Sound',icon:'sound',region:'Left + right earcups'},
